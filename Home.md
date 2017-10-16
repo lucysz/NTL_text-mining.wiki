@@ -1,3 +1,14 @@
+# October 1-15 Week 2 & 3
+Still getting familiar with Beautiful Soup for scrapping the DSM-5 online version. Some difficulties include:  
+  
+1. I am able to scrap the code, the name and the diagnostic criteria separately into different files but as some diagnostic do not have corresponding codes and also have tables in the criteria. It is difficult to match them.   
+2. I still feel unfamiliar with some of the functions of Beautiful Soup, so I am still reading through the documentations.   
+
+For the sentimental analysis part. I used the algorithm to tokenize all text in each chapter using the file I created with Beautiful soup(so the file only contains the main contents but not name or code for the diagnoses). I tag each word as positive tone or negative tone and count how many tags that I created. The positive/ negative tones are determined according to the positive.yml and negative.yml found online. So some of the details about these two files still need to be checked.   
+Using this program just for now, most of the chapters are neutral but 4-5 chapters show slightly negative inclination with the sentiment score of -1 to -4. (The tone is negative when sentiment score is negative, vice versa.) So right now we don't know how much precisely the chapters are negative but at least we know using such algorithm, chapters are indeed negative. And we need to think of an adjustment of this sentiment bias.   
+  
+For the gender bias, it is similar with the sentimental bias detecting but for this moment I cannot find a collected file of gender-biased words. More research needs to be done with gender bias. 
+
 # September 18-25 Week 1
 
 Going over the techniques that we used to reduce the bias in the DSM-5 in this summer: tf-idf, cosine similarity, etc. However, during this summer we did not get in touch with the grammar bias, such as the similarity of the construction of sentences. The raw data of tf-idf on the features of 500 of n-grams(3-6) is in  the repository and we probably want to do with more features and all n-gram sizes. The plain text file of the DSM-5 is also in the repository. 
