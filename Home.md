@@ -11,6 +11,13 @@ Right now I am also working on the bias caused by the readability and still work
   
 For the gender bias, it is similar with the sentimental bias detecting but for this moment I cannot find a collected file of gender-biased words. More research needs to be done with gender bias. 
 
+To-do List:  
+1. For Readability:
+Try by diagnoses but not the whole chapter (Check)  
+Check see whether one diagnoses make the whole chapter very confusing. (Check)  
+Check the indices and their cut-off point.(Check)
+
+
 # September 18-25 Week 1
 
 Going over the techniques that we used to reduce the bias in the DSM-5 in this summer: tf-idf, cosine similarity, etc. However, during this summer we did not get in touch with the grammar bias, such as the similarity of the construction of sentences. The raw data of tf-idf on the features of 500 of n-grams(3-6) is in  the repository and we probably want to do with more features and all n-gram sizes. The plain text file of the DSM-5 is also in the repository. 
