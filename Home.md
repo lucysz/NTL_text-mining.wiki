@@ -1,4 +1,4 @@
-# October 15-22 Week 4
+# October 22-29 Week 5
 
 This week, I mainly concentrate on creating the data set of smog index for each diagnosis's diagnostic features. Out of 223 diagnoses, 162 have description about diagnostic features. The top five most complicated diagnoses are Bipolar and Related Disorder Due to Another Medical Condition, Sexual Sadism Disorder, Sedative, Hypnotic, or Anxiolytic Intoxication, Social (Pragmatic) Communication Disorder and Substance/Medication-Induced Obsessive-Compulsive and Related Disorder. And the easiest one is Trichotillomania (Hair-Pulling Disorder), which is reasonable. 
 
