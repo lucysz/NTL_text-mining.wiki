@@ -1,4 +1,10 @@
-# November 5 - 12 Week 6   
+# November 12 - 19 Week 8   
+  
+This week, I have changed the y axis of the stacked barplot to be percentage of the whole chapter. For the most difficult chapter, Chapter 19 has 75% high level diagnoses, 25% low level diagnoses. Chapter 3 has 60% high level diagnoses and 40% medium level diagnoses. Only Chapter 3 and Chapter 19 has high level diagnoses more than 50% and Chapter 4 has high level diagnoses for just 50%. The validation of smog test is still under testing and the cutoff points of low, medium and high level are still needed to be better determined.   
+The sentence check of each diagnoses text is trivial and a little bit vague. Because generally speaking, all of the descriptive text for the diagnoses have been divided into many sentences, so even though there is some sentences that are more difficult than normal level, it would not influence the whole paragraph's difficulty level that much.    
+  
+
+# November 5 - 12 Week 7   
   
 
 This week, I fixed the problem with the beautiful soup program and the program for Smog Index Calculation program.   
