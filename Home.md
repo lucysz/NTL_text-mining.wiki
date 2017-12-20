@@ -1,4 +1,4 @@
-# December 3 - 10 Week 9   
+# December 3 - 10 Week 10   
   
 This week, I finally analyzed the data and tried to connect the pattern that I found using the data analysis of readability test to the likelihood of misdiagnosis. The result shows that the smog index is highest for chapter 19 and then chapter 3, which shed some light to the high probability of misdiagnosis of Bipolar related disorders. However, chapter 19 is difficult out of my expectation. Some other disorders that are usually reported as common disorders for misdiagnoses are Anxiety disorders, Depression disorders, ADHD, etc. However, these disorders have smog index not that high and even lower than the average smog index of all disorders. The result is kind of counterintuitive, so I went to visit Professor Randy Frost and he suggested that the name of disorders might cause some inflation of the smog index, especially for the long and complex names of disorders in chapter 19. So I went back to check the text for each disorder, eliminating names of disorder, reference and non-character notations (all non-letter elements except for numbers and periods). Then I did the same thing in the previous weeks, detecting the outliers, eliminating the sentences contain low information, and then calculated the smog index for each disorder. Even though the difference between every pair chapters becomes larger, Chapter 19 still has higher Smog index on average compared with Chapter 3 and other disorders that are reported as common disorders for misdiagnoses still have Smog Index lower than average. So I checked the text for those commonly misdiagnosed disorders, and I find that the language usage is truly easy but the diagnostic features contain mainly descriptive sentences and examples.   
       
@@ -6,7 +6,7 @@ So we can conclude that misdiagnosis might be related to the difficulty level of
 
 # November 26 - December 3 Week 9   
 
-This week I revised the code of web scrapper and text tokenizer. The new tokneizer will not break "e.g." into 2 sentences but recognize it as a special type of word. Before computing Smog Index for any sentence or paragraph, the text was cleaned by eliminating names of disorder, reference and non-character notations (all non-letter elements except for numbers and periods) were eliminated from the text. I
+This week I revised the code of web scrapper and text tokenizer. The new tokneizer will not break "e.g." into 2 sentences but recognize it as a special type of word.   
 
 In order to check whether a disorder is hard because one or two sentences in the text is extremely hard or a disorder is hard in general, I calculated the difficulty ratio (the number of polysyllabic words over the number of words in the sentence) per sentence for each of 158 disorders to detect any sentence with extremely high difficulty level and is recognized as an outlier. Then unusually difficult sentences for each diagnosis were analyzed and removed if they are irrelevant to making diagnosis. Here are some sentences that I will consider eliminating (part of sentence): 
 
@@ -15,9 +15,6 @@ In order to check whether a disorder is hard because one or two sentences in the
 •	Brief Introduction of disorders: “Intellectual disability is a heterogeneous condition with multiple causes.” (Chapter 1 Associated Feature of Intellectual Disability (Intellectual Developmental Disorder))
 
 •	Refer to a diagnostic criteria: “The learning difficulties manifest as a range of observable, descriptive behaviors or symptoms (as listed in Criteria A1–A6).” (Chapter 1 Specific Learning Disorder) But here I will delete the parenthesis but not the complete sentence. 
-
-After cleaning and standardizing these difficult sentences, I parsed the text for each disorder into the Smog Index Calculator in Python and created the following boxplot. 
-
 
 
 # November 12 - 19 Week 8   
